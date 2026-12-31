@@ -5,16 +5,22 @@
     <vendor>thinkAmi</vendor>
     <category>Navigation</category>
     <description><![CDATA[
-        <p>Railroads is a plugin for RubyMine that lists rails routes results and transitions to files.</p>
-
-        <p>There was a great plugin called <a href="https://plugins.jetbrains.com/plugin/7110-railways">Railways</a> that I loved very much. However, since IDE version 2023.3, it is no longer available for installation, so I created this plugin.</p>
+        <p>Railroads is a plugin for RubyMine and IntelliJ IDEA (with the Ruby plugin) that lists rails routes results and transitions to files.</p>
 
         <h2>Features</h2>
         <ul>
             <li>Displays routes of Ruby on Rails application/engine in a separate "Railroads" panel</li>
             <li>The listed path and name can be copied from the context menu</li>
             <li>Provides quick routes filtering by route path, controller/action or route name</li>
+            <li>Provides routes filtering by HTTP method, which can be combined with the text filter</li>
+            <li>Provides routes sorting by clicking a column header, which cycles through ascending, descending and the original order of rails routes</li>
         </ul>
+
+        <h2>Project status</h2>
+        <p>Railroads is still maintained, including bug fixes and support for new IDE versions. I don't plan to add major features on my own, but requests are welcome on <a href="https://github.com/thinkAmi/railroads/issues">GitHub Issues</a>.</p>
+
+        <h2>Relationship to Railways</h2>
+        <p>Railroads started in 2024 as a friendly fork of <a href="https://plugins.jetbrains.com/plugin/7110-railways">Railways</a>, because Railways could not be installed on IDE 2023.3 or later at that time. Railways 1.0.0, released in December 2026, supports IDE 2026.3 and later. The two are separate plugins, developed independently.</p>
     ]]></description>
 
 	<depends>com.intellij.modules.platform</depends>
